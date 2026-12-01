@@ -1,0 +1,43 @@
+{
+  "database_path": "data/radar.db",
+  "github": {
+    "token_env": "GITHUB_TOKEN",
+    "discovery_days": 45,
+    "min_stars": 10,
+    "max_results_per_keyword": 20,
+    "refresh_existing_limit": 40,
+    "request_timeout_seconds": 20
+  },
+  "keywords": [
+    "ai agent",
+    "llm tooling",
+    "developer tools",
+    "code assistant",
+    "observability",
+    "inference",
+    "rag",
+    "mcp server"
+  ],
+  "excluded_topics": ["tutorial", "awesome-list", "course"],
+  "dashboard": {
+    "host": "127.0.0.1",
+    "port": 8787,
+    "page_size": 100
+  },
+  "sources": {
+    "x": {
+      "enabled": false,
+      "provider": null
+    }
+  },
+  "market": {
+    "enabled": true,
+    "request_timeout_seconds": 20,
+    "hacker_news": {"enabled": true, "max_items": 25},
+    "gdelt": {"enabled": true, "timespan": "3d", "max_records": 150},
+    "sec": {"enabled": false, "user_agent": "", "ciks": []},
+    "official_feeds": [],
+    "companies": []
+  }
+}
+

@@ -1,0 +1,163 @@
+[
+  {
+    "slug": "wing-assistant", "name": "Wing Assistant", "name_zh": "Wing Assistant",
+    "website": "https://wingassistant.com/", "location": "中国境内远程", "work_mode": "中国远程", "remote_scope": "候选人可在中国境内；岗位表单提示可能需要配合美国东部时间，不提供签证担保。",
+    "funding_stage": "Seed", "funding_amount": "US$2.1M", "funding_date": "2021-10", "funding_source": "UC Irvine 商学院",
+    "funding_source_url": "https://merage.uci.edu/news/2021/12/A-Pandemic-Pivot-Results-in-2.1-Million-in-Seed-Funding-for-Wing-Assistant.html",
+    "founders": "Karan Kanwar、Martin Gomez、Roland Polzin、Saideep Gupta（UC Irvine 来源）",
+    "core_product": "面向中小企业的远程人才与虚拟助理服务；Central AI 团队正在构建面向 SMB 的 Agent 产品。",
+    "differentiation": "把人工服务网络与 AI 工作流结合，并以公司内部 0→1 团队方式开发 Agent 产品。",
+    "growth_signals": "2024 年融资合作方披露其使用 US$1.4M 非稀释资金后达到 210% 年化增长；该数字来自资金提供方案例，需注意口径。",
+    "risks": "Seed 轮时间较早，后续股权融资情况待核实；岗位强调高强度，并可能要求美国时区协作。",
+    "recommendation": "岗位、远程地域和投递入口都最明确，适合能直接参与 0→1、英语沟通强的 AI 产品经理。",
+    "evidence_grade": "A", "verification_status": "官方岗位可访问", "verified_at": "2026-11-09",
+    "jobs": [{"title":"Product Manager - AI","location":"中国","remote_scope":"中国境内远程；可能需要美国东部时间协作","source_url":"https://jobs.lever.co/getwingapp/6de1ca37-69c0-4ba1-a7aa-82d4d19dcb4d","source_name":"Wing Lever 官方招聘","source_type":"official_ats","status":"在招页面可访问","verified_at":"2026-11-09"}]
+  },
+  {
+    "slug": "tokenfab", "name": "TokenFab", "name_zh": "象元工坊",
+    "website": "https://www.tokenfab.cn/", "location": "深圳", "work_mode": "深圳本地", "remote_scope": "官网岗位标注深圳，未发现远程说明。",
+    "funding_stage": "待核实", "funding_amount": "待核实", "funding_date": "待核实", "funding_source": "尚无可靠公开披露", "funding_source_url": "",
+    "founders": "待核实", "core_product": "企业级 AI 基础设施、模型服务、GPU 集群与 MaaS 平台。",
+    "differentiation": "覆盖模型部署、推理优化、算力与 Agent 平台，强调企业级稳定、安全和可控。",
+    "growth_signals": "官网持续发布深圳、北京、上海等地岗位，并同时招聘 AI Agent 与 AI API/MaaS 产品经理。",
+    "risks": "融资轮次、金额及创始团队缺少可靠公开披露；ToB 基础设施销售和交付周期可能较长。",
+    "recommendation": "深圳本地匹配度高，岗位与 AI Agent/MaaS 产品经验直接相关，建议优先核实团队规模和融资背景。",
+    "evidence_grade": "A", "verification_status": "公司官网岗位可访问", "verified_at": "2026-11-09",
+    "jobs": [{"title":"AI产品经理（AI Agent）","location":"深圳","remote_scope":"现场办公，远程待核实","source_url":"https://www.tokenfab.cn/zh/join.html","source_name":"TokenFab 官方招聘","source_type":"official","status":"在招页面可访问","verified_at":"2026-11-09"},{"title":"AI产品经理（AI API / MaaS）","location":"深圳等地，具体以官网为准","remote_scope":"待核实","source_url":"https://www.tokenfab.cn/zh/join.html","source_name":"TokenFab 官方招聘","source_type":"official","status":"在招页面可访问","verified_at":"2026-11-09"}]
+  },
+  {
+    "slug": "bjak-a1", "name": "BJAK / A1", "name_zh": "BJAK / A1",
+    "website": "https://bjak.my/", "location": "中国境内远程", "work_mode": "中国远程", "remote_scope": "岗位明确要求候选人已经在中国境内；英文为主要工作语言。",
+    "funding_stage": "自筹 / 待核实", "funding_amount": "A1 对外融资未披露", "funding_date": "待核实", "funding_source": "官方职位称 A1 为 BJAK 支持的独立、自筹 AI 团队", "funding_source_url": "https://jobs.ashbyhq.com/bjakcareer/c3f86ebf-ebb6-4456-a257-98f84d7781e4",
+    "founders": "BJAK / A1 创始团队公开信息待进一步核实。",
+    "core_product": "AI 原生金融、投资与主动式通信/协作应用，强调长期任务、持久上下文和真实任务完成。",
+    "differentiation": "依托 BJAK 的东南亚金融场景，同时以小型独立团队探索 Agent-first 消费应用。",
+    "growth_signals": "同一官方招聘系统存在多条中国远程 PM、Product Owner 与 Technical PM 岗位。",
+    "risks": "不属于已核实的 Seed–Series A 融资公司；岗位数量多但团队边界和具体产品归属需要面试确认。",
+    "recommendation": "中国远程地域最清晰之一，适合技术型 PM；投递前应确认雇佣主体、薪酬币种和劳动合同所在地。",
+    "evidence_grade": "A", "verification_status": "官方 ATS 岗位可访问", "verified_at": "2026-11-09",
+    "jobs": [{"title":"Technical Product Manager","location":"中国","remote_scope":"中国境内远程","source_url":"https://jobs.ashbyhq.com/bjakcareer/c3f86ebf-ebb6-4456-a257-98f84d7781e4","source_name":"BJAK Ashby 官方招聘","source_type":"official_ats","status":"在招页面可访问","verified_at":"2026-11-09"},{"title":"Product Manager - AI Investing","location":"中国","remote_scope":"明确要求常驻中国，可远程","source_url":"https://jobs.ashbyhq.com/bjakcareer/0fb332d1-7703-44dd-baed-833568b83b48/","source_name":"BJAK Ashby 官方招聘","source_type":"official_ats","status":"在招页面可访问","verified_at":"2026-11-09"}]
+  },
+  {
+    "slug": "dify", "name": "Dify", "name_zh": "Dify / LangGenius",
+    "website": "https://dify.ai/", "location": "上海 / 苏州 / 可远程岗位", "work_mode": "中国远程", "remote_scope": "官网称合适岗位支持远程、无强制到岗；具体职位仍需单独确认。",
+    "funding_stage": "Pre-A", "funding_amount": "US$30M", "funding_date": "2026-03-10", "funding_source": "Dify 官方融资公告", "funding_source_url": "https://www.dify.ai/blog/dify-raises-30m-tomorrow-s-organizations-will-be-built-by-people-and-agents",
+    "founders": "张路宇（Luyu Zhang，创始人兼 CEO；官方融资公告）",
+    "core_product": "开源 LLM 应用与 Agent 工作流开发平台，覆盖模型、RAG、编排、评测与企业部署。",
+    "differentiation": "开源生态与企业产品并行；官方招聘页披露 13万+ GitHub Stars、140万+ 运行实例和 280+ 企业客户。",
+    "growth_signals": "2026 年完成 US$30M Pre-A；官方招聘页仍有中国岗位。",
+    "risks": "目前未发现目标 PM / Product Lead 职位；现有 Product Marketing Manager 与纯产品管理并不等同。",
+    "recommendation": "公司阶段、产品和增长都高度匹配，可作为主动联系对象，但不要把产品营销岗位误判为产品经理。",
+    "evidence_grade": "A", "verification_status": "官网数据与岗位可访问", "verified_at": "2026-11-09",
+    "jobs": [{"title":"Product Marketing Manager","location":"中国","remote_scope":"公司支持合适岗位远程，具体地域待确认","source_url":"https://join.dify.ai/roles","source_name":"Dify 官方招聘","source_type":"official","status":"在招，但不是目标 PM 岗位","verified_at":"2026-11-09"}]
+  },
+  {
+    "slug": "gaiahubs", "name": "GAIAHubs", "name_zh": "GAIAHubs",
+    "website": "待核实", "location": "深圳", "work_mode": "深圳本地", "remote_scope": "第三方岗位列表标注深圳；办公模式待核实。",
+    "funding_stage": "待核实", "funding_amount": "待核实", "funding_date": "待核实", "funding_source": "待核实", "funding_source_url": "",
+    "founders": "待核实", "core_product": "AI 产品方向待公司官方资料核实。", "differentiation": "待核实。",
+    "growth_signals": "近期招聘聚合页出现 AI 产品经理与 UI/UX 岗位。", "risks": "目前只有第三方招聘证据，公司主体、融资与岗位是否仍开放均需二次核验。",
+    "recommendation": "地理和岗位标题高度匹配，但应先索取公司官网、JD 原文和雇佣主体。",
+    "evidence_grade": "B", "verification_status": "第三方近期岗位，待官方确认", "verified_at": "2026-11-09",
+    "jobs": [{"title":"AI产品经理","location":"深圳","remote_scope":"待核实","source_url":"https://glownext.me/jobs","source_name":"Glow 岗位大厅","source_type":"third_party","status":"第三方近期展示","verified_at":"2026-11-09"}]
+  },
+  {
+    "slug": "wilo-ai", "name": "Wilo", "name_zh": "Wilo",
+    "website": "待核实", "location": "深圳", "work_mode": "深圳本地", "remote_scope": "第三方岗位列表标注深圳。",
+    "funding_stage": "待核实", "funding_amount": "待核实", "funding_date": "待核实", "funding_source": "待核实", "funding_source_url": "",
+    "founders": "待核实", "core_product": "从岗位组合推测涉及消费端 AI/Agent，但缺少公司官方产品页，不能据此下结论。", "differentiation": "待核实。",
+    "growth_signals": "第三方岗位页同时出现 C 端产品经理、Agent 工程师、算法与海外营销岗位。",
+    "risks": "公司官网、融资和岗位原文未核实；Wilo 名称可能与其他企业重名。", "recommendation": "可列为深圳线索，但未拿到官方 JD 前不建议高优先级投入。",
+    "evidence_grade": "B", "verification_status": "第三方线索，主体待核实", "verified_at": "2026-11-09",
+    "jobs": [{"title":"C端产品经理","location":"深圳","remote_scope":"待核实","source_url":"https://glownext.me/jobs","source_name":"Glow 岗位大厅","source_type":"third_party","status":"第三方近期展示","verified_at":"2026-11-09"}]
+  },
+  {
+    "slug": "nature-select", "name": "Nature Select", "name_zh": "Nature Select",
+    "website": "待核实", "location": "远程", "work_mode": "远程待核实", "remote_scope": "第三方页面仅写远程，是否接受中国境内及劳动合同主体待核实。",
+    "funding_stage": "待核实", "funding_amount": "待核实", "funding_date": "待核实", "funding_source": "待核实", "funding_source_url": "",
+    "founders": "待核实", "core_product": "产品方向待官方材料确认。", "differentiation": "待核实。",
+    "growth_signals": "第三方列表同时出现 Senior/Junior AI Product Manager、研发项目经理、增长和品牌岗位。",
+    "risks": "缺乏官方公司和岗位页面；远程不等于中国境内可雇佣。", "recommendation": "岗位标题匹配，但应先验证公司主体、薪酬支付方式和中国税务/社保安排。",
+    "evidence_grade": "B", "verification_status": "第三方远程线索，地域待核实", "verified_at": "2026-11-09",
+    "jobs": [{"title":"Senior / Junior AI Product Manager","location":"远程","remote_scope":"是否接受中国境内待核实","source_url":"https://glownext.me/jobs","source_name":"Glow 岗位大厅","source_type":"third_party","status":"第三方近期展示","verified_at":"2026-11-09"}]
+  },
+  {
+    "slug": "dandan-ai", "name": "DanDan AI", "name_zh": "旦旦人工智能",
+    "website": "待核实", "location": "深圳", "work_mode": "深圳本地", "remote_scope": "校方发布材料指向深圳公司，远程待核实。",
+    "funding_stage": "待核实", "funding_amount": "待核实", "funding_date": "待核实", "funding_source": "待核实", "funding_source_url": "",
+    "founders": "材料仅描述与创始人直接协作，姓名待核实。", "core_product": "AI 驱动的人才搜寻与技术人才管道工具。",
+    "differentiation": "强调 AI 原生招聘流程、模型评测和全球技术人才搜索。", "growth_signals": "香港中文大学（深圳）就业材料发布双语招聘说明。",
+    "risks": "目标岗位并非明确 PM；融资、创始人和正式产品数据未公开核实。", "recommendation": "适合愿意承担 Founder's Associate/0→1 泛产品职责的人，需先确认岗位边界。",
+    "evidence_grade": "B", "verification_status": "高校就业材料可访问", "verified_at": "2026-11-09",
+    "jobs": [{"title":"创始人团队 / 0→1 综合岗位（非明确 PM）","location":"深圳","remote_scope":"待核实","source_url":"https://career.cuhk.edu.cn/attachment/careercuhk/ueditor/file/20260509/8780_III-Intuition-DanDan-CUHK-JD-bilingual_2.pdf","source_name":"香港中文大学（深圳）就业材料","source_type":"university","status":"材料可访问，是否仍在招待核实","verified_at":"2026-11-09"}]
+  },
+  {
+    "slug": "atria", "name": "Atria", "name_zh": "Atria",
+    "website": "待核实", "location": "APAC 远程", "work_mode": "远程待核实", "remote_scope": "官方 ATS 写明完全远程、偏好 APAC 时区；是否可在中国签约待核实。",
+    "funding_stage": "待核实", "funding_amount": "待核实", "funding_date": "待核实", "funding_source": "待核实", "funding_source_url": "",
+    "founders": "待核实", "core_product": "AI 广告创意工作流平台，服务 Meta、TikTok 等渠道的营销团队。",
+    "differentiation": "强调广告创意、工作流和效果数据闭环；团队日常协作以中文为主。", "growth_signals": "官方 ATS 发布 APAC 优先的远程 Product Engineer。",
+    "risks": "岗位是 Product Engineer，不是 PM；融资与中国雇佣实体待核实。", "recommendation": "如果具备开发能力且愿意做产品工程混合角色，匹配度高于传统 PM。",
+    "evidence_grade": "A", "verification_status": "官方 ATS 可访问，岗位为相邻角色", "verified_at": "2026-11-09",
+    "jobs": [{"title":"Product Engineer","location":"APAC 远程","remote_scope":"APAC 时区优先；中国签约待核实","source_url":"https://jobs.ashbyhq.com/atria/3dd06bd1-3dd4-43cd-ab6a-7428ad160f3e","source_name":"Atria Ashby 官方招聘","source_type":"official_ats","status":"在招页面可访问，非传统 PM","verified_at":"2026-11-09"}]
+  },
+  {
+    "slug": "0g-labs", "name": "0G Labs", "name_zh": "0G Labs",
+    "website": "https://0g.ai/", "location": "新加坡 / 远程", "work_mode": "远程待核实", "remote_scope": "官方职位为新加坡 Remote；是否接受中国境内长期办公未明确。",
+    "funding_stage": "待核实", "funding_amount": "待核实", "funding_date": "待核实", "funding_source": "待核实", "funding_source_url": "",
+    "founders": "待核实", "core_product": "面向企业的 AI 基础设施、计算、存储和开发者平台。", "differentiation": "把分布式基础设施与 AI 工作负载结合，岗位要求同时理解技术平台与企业商业化。",
+    "growth_signals": "官方 ATS 存在 Enterprise Product Manager 职位。", "risks": "中国境内远程资格和融资阶段均未在本轮核实；可能涉及 Web3/代币合规风险。",
+    "recommendation": "适合 AI 基础设施 / 云平台 PM，但必须先向招聘方确认中国地域和雇佣合规。",
+    "evidence_grade": "A", "verification_status": "官方 ATS 可访问，地域待确认", "verified_at": "2026-11-09",
+    "jobs": [{"title":"Enterprise Product Manager","location":"Singapore / Remote","remote_scope":"是否接受中国境内待核实","source_url":"https://jobs.ashbyhq.com/0g/859cb27c-7bb8-4c80-8bd7-1c053a01d21a","source_name":"0G Ashby 官方招聘","source_type":"official_ats","status":"在招页面可访问","verified_at":"2026-11-09"}]
+  },
+  {
+    "slug": "animoca-minds", "name": "Animoca Minds", "name_zh": "Animoca Minds",
+    "website": "https://www.animocabrands.com/", "location": "中国远程", "work_mode": "中国远程", "remote_scope": "官方 Lever 职位标注 China / Remote。",
+    "funding_stage": "不适用（成熟集团）", "funding_amount": "不适用", "funding_date": "不适用", "funding_source": "Animoca Brands 集团内部项目", "funding_source_url": "https://jobs.lever.co/animocabrands/66c6bd95-742d-4dfd-974d-f6a25e6a81ee",
+    "founders": "Animoca Brands 联合创始团队；Minds 项目具体负责人待核实。", "core_product": "AI Specialist、Quest 与 3D 世界结合的垂直 AI 应用。",
+    "differentiation": "依托 Animoca 现有用户与内容生态推进垂直 AI 的 GTM 和交易闭环。", "growth_signals": "官方 Lever 同时发布 Vertical AI PM 与 GTM AI PM。",
+    "risks": "不是 Seed–Series A 初创公司，与目标阶段不符；部分岗位可能为顾问制。", "recommendation": "作为中国远程 PM 的边界备选保留，不应进入早期公司优先列表。",
+    "evidence_grade": "A", "verification_status": "官方岗位可访问，阶段不匹配", "verified_at": "2026-11-09",
+    "jobs": [{"title":"Vertical AI Product Manager","location":"中国","remote_scope":"中国远程","source_url":"https://jobs.lever.co/animocabrands/66c6bd95-742d-4dfd-974d-f6a25e6a81ee","source_name":"Animoca Lever 官方招聘","source_type":"official_ats","status":"在招页面可访问","verified_at":"2026-11-09"}]
+  },
+  {
+    "slug": "astribot", "name": "Astribot", "name_zh": "星尘智能",
+    "website": "https://www.astribot.com/", "location": "深圳", "work_mode": "深圳本地", "remote_scope": "公司地址在深圳南山，官网未见产品岗位远程说明。",
+    "funding_stage": "B轮（阶段不匹配）", "funding_amount": "本轮金额待核实", "funding_date": "2026-06", "funding_source": "公司官网与公开报道；精确金额待核实", "funding_source_url": "https://www.astribot.com/careers/",
+    "founders": "创始团队姓名在本轮未以官方来源核实。", "core_product": "Astribot S1 等人形机器人及面向 AI 的软硬件一体化系统。",
+    "differentiation": "强调 Design for AI 架构、绳驱机器人和高质量具身数据获取。", "growth_signals": "官网持续招聘，深圳有明确办公地址；已进入 B 轮阶段。",
+    "risks": "已超过 Seed–Series A 范围；当前官网热招未看到目标 PM 岗位。", "recommendation": "深圳具身智能高质量观察标的，但不应误标为当前 PM 机会。",
+    "evidence_grade": "A", "verification_status": "官网可访问，无目标岗位", "verified_at": "2026-11-09",
+    "jobs": [{"title":"当前未发现 PM / Product Lead","location":"深圳","remote_scope":"不适用","source_url":"https://www.astribot.com/careers/","source_name":"星尘智能官方招聘","source_type":"official","status":"观察名单","verified_at":"2026-11-09"}]
+  },
+  {
+    "slug": "siliconflow", "name": "SiliconFlow", "name_zh": "硅基流动",
+    "website": "https://www.siliconflow.cn/", "location": "中国", "work_mode": "地域待核实", "remote_scope": "本轮未核实目标岗位工作方式。",
+    "funding_stage": "B轮（阶段不匹配）", "funding_amount": "A轮数亿元人民币；B轮金额待核实", "funding_date": "2026-06", "funding_source": "硅基流动官网发展历程", "funding_source_url": "https://www.siliconflow.cn/about",
+    "founders": "袁进辉（创始人兼 CEO；公司公开资料）", "core_product": "独立 Token 供应平台 SiliconCloud 与企业私有化 MaaS。",
+    "differentiation": "自研推理加速、异构算力编排，兼容国际与国产芯片，并坚持独立开放的模型服务定位。",
+    "growth_signals": "官网披露 1000万+ 注册用户、13000+ 企业客户和 170+ 模型。", "risks": "已进入 B 轮，不符合 Seed–Series A；本轮未发现可验证的目标 PM 岗位。",
+    "recommendation": "产品和增长强，但只作为行业标杆与未来岗位观察，不进入早期优先投递。",
+    "evidence_grade": "A", "verification_status": "融资与产品官网可核实，无目标岗位", "verified_at": "2026-11-09", "jobs": []
+  },
+  {
+    "slug": "flowtica", "name": "Flowtica", "name_zh": "Flowtica",
+    "website": "待核实", "location": "深圳", "work_mode": "深圳本地", "remote_scope": "第三方列表标注深圳。",
+    "funding_stage": "待核实", "funding_amount": "待核实", "funding_date": "待核实", "funding_source": "待核实", "funding_source_url": "",
+    "founders": "待核实", "core_product": "产品与公司主体待核实。", "differentiation": "待核实。", "growth_signals": "第三方岗位页出现海外社媒、KOL 与广告投放岗位，可能处于海外增长阶段。",
+    "risks": "没有发现目标 PM 岗位，且公司主体、融资和官网均待核实。", "recommendation": "仅保留为深圳 AI 产品增长线索。",
+    "evidence_grade": "B", "verification_status": "第三方线索，无目标岗位", "verified_at": "2026-11-09",
+    "jobs": [{"title":"当前仅见增长类岗位（非目标 PM）","location":"深圳","remote_scope":"待核实","source_url":"https://glownext.me/jobs","source_name":"Glow 岗位大厅","source_type":"third_party","status":"观察名单","verified_at":"2026-11-09"}]
+  },
+  {
+    "slug": "odysslife", "name": "OdyssLife", "name_zh": "OdyssLife",
+    "website": "待核实", "location": "深圳", "work_mode": "深圳本地", "remote_scope": "第三方列表标注深圳。",
+    "funding_stage": "待核实", "funding_amount": "待核实", "funding_date": "待核实", "funding_source": "待核实", "funding_source_url": "",
+    "founders": "待核实", "core_product": "从岗位标题只能确认涉及可穿戴硬件，是否属于 AI 产品待核实。", "differentiation": "待核实。",
+    "growth_signals": "第三方页面出现可穿戴硬件项目经理、移动端、全栈与海外营销岗位。", "risks": "项目经理不等于产品经理；AI 属性、融资与公司主体均待核实。",
+    "recommendation": "作为深圳产品相邻岗位观察，不应视作已验证的 AI PM 机会。",
+    "evidence_grade": "B", "verification_status": "第三方相邻岗位", "verified_at": "2026-11-09",
+    "jobs": [{"title":"可穿戴硬件项目经理（相邻岗位）","location":"深圳","remote_scope":"待核实","source_url":"https://glownext.me/jobs","source_name":"Glow 岗位大厅","source_type":"third_party","status":"第三方近期展示","verified_at":"2026-11-09"}]
+  }
+]
